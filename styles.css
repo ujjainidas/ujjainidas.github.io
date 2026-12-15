@@ -37,21 +37,22 @@ button { font: inherit; }
 .site-nav { display: flex; align-items: center; gap: clamp(20px, 3.1vw, 46px); }
 .nav-link { color: #41465a; font-size: 14px; transition: color 180ms ease; }
 .nav-link:hover, .nav-link.is-current { color: var(--violet); }
-.nav-cv {
+.nav-button {
   min-height: 46px;
   display: inline-flex;
   align-items: center;
   gap: 12px;
   padding: 0 18px;
   border-radius: 6px;
-  background: #e993c4;
+  background: var(--violet);
   color: #24283f;
   font-size: 14px;
   font-weight: 700;
   transition: background 180ms ease, transform 180ms ease;
 }
-.nav-cv:hover { background: #e993c4; transform: translateY(-2px); }
-.nav-cv svg, .text-link svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.nav-link.nav-button, .nav-link.nav-button:hover { color: var(--ink); }
+.nav-button:hover { background: var(--violet); transform: translateY(-2px); }
+.nav-button svg, .text-link svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .menu-toggle { display: none; }
 
 .hero {
@@ -193,7 +194,7 @@ h1 strong { font-weight: 500; }
   }
   .site-nav.is-open { display: flex; flex-direction: column; }
   .nav-link { padding: 12px 4px; }
-  .nav-cv { justify-content: center; margin-top: 8px; }
+  .nav-link.nav-button { justify-content: center; margin-top: 8px; padding: 0 18px; }
   .hero { min-height: unset; }
   .empty-page { min-height: calc(100svh - 131px); }
   .hero-inner { min-height: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 58px 0 76px; }
