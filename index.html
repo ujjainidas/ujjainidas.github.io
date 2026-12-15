@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ujjaini Das is an HCI and accessibility researcher working on adaptive, physical systems."
+    />
+    <meta name="theme-color" content="#f8fbfa" />
+    <title>Ujjaini Das | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Ujjaini Das, home">ujjaini das<span>.</span></a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a class="nav-link is-current" href="#home" aria-current="page">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="dance-a11y.html">Dance A11y</a>
+        <a class="nav-link" href="vid2coach.html">Vid2Coach</a>
+        <a class="nav-link" href="accessible-hri.html">Accessible HRI</a>
+        <a class="nav-link" href="mailto:ujjaini@utexas.edu">Email me</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="hero-inner">
+        <section class="intro" aria-labelledby="hero-title">
+          <h1 id="hero-title">hi! i’m ujjaini</h1>
+          <p class="role">hci <span>&</span> accessibility researcher</p>
+
+          <div class="social-links" aria-label="Profile links">
+            <a class="social-link" href="https://www.linkedin.com/in/ujjainidas/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <img src="linkedin.png" alt="" aria-hidden="true" />
+            </a>
+            <a class="social-link" href="https://scholar.google.com/citations?user=IX4S7rEAAAAJ" target="_blank" rel="noreferrer" aria-label="Google Scholar">
+              <img src="scholar.png" alt="" aria-hidden="true" />
+            </a>
+            <a class="social-link" href="cv.pdf" aria-label="Open CV PDF">
+              <img src="cv.png" alt="" aria-hidden="true" />
+            </a>
+          </div>
+        </section>
+
+        <div class="portrait-stage" aria-label="Portrait of Your Name">
+          <div class="portrait-frame">
+            <span class="portrait-initials" aria-hidden="true">UD</span>
+            <img class="portrait-image" src="profile.png" alt="ujjaini das" />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">about me</h2>
+      <p>
+        I am a recent graduate that studied Computer Science and Robotics at
+        <a href="https://www.utexas.edu/">UT Austin</a> in the
+        <a href="https://www.cs.utexas.edu/turing-scholars-honors-program">Turing Scholars</a>
+        honors program. Advised by <a href="https://amypavel.com/">Dr. Amy Pavel</a>, I am working on
+        supporting and augmenting physical experiences.
+      </p>
+      <p>
+        My recent work makes complex movement learning (<em>i.e.,</em>
+        <a href="https://doi.org/10.48550/arXiv.2511.09658">dance</a>) accessible for blind and
+        low-vision (BLV) learners. I’ve also collaborated on
+        <a href="https://doi.org/10.48550/arXiv.2506.00717">accessible video-based task assistance</a>
+        and <a href="https://minahuh.com/Accessible_Robot_Oversight.pdf">designing accessible household
+        robot oversight</a>. My work has been published at <a href="https://dl.acm.org/conference/chi">CHI</a>
+        and <a href="https://sigchi.org/events/uist-2025/">UIST</a>! 
+      </p>
+      <p>
+        I am broadly excited about enhancing learning and creativity through adaptive, physical systems.
+        I use community-centered approaches such as <a href="https://arxiv.org/abs/2511.09658">co-design</a>
+        and user-informed <a href="https://doi.org/10.48550/arXiv.2506.00717">system development and
+        evaluation</a> to amplify the voices of people underserved by technology.
+      </p>
+      <p>
+        I have also completed three internships at <a href="https://www.apple.com/">Apple</a>, where I
+        worked on features for <a href="https://www.apple.com/apple-intelligence/">Apple Intelligence</a>
+        and <a href="https://www.idownloadblog.com/2025/06/19/use-3d-wallpaper-iphone/">iOS UI/UX</a>.
+        I am currently a full-time engineer building camera software across features including
+        <a href="https://support.apple.com/en-us/105117">in-call Video Effects</a>,
+        <a href="https://support.apple.com/en-ca/guide/apple-vision-pro/tana1ea03f18/visionos">Spatial Personas</a>,
+        <a href="https://support.apple.com/en-us/102546">Continuity Camera</a>, and
+        <a href="https://www.igeeksblog.com/how-to-use-dual-capture-video-on-iphone-17/">Dual Capture</a>.
+      </p>
+      <p>
+        Beyond research, I enjoy dancing. I was trained in Bharatnatyam as a child and I began learning
+        Hip-hop in college. I also enjoy making art and have worked with various mediums for the past 10 years.
+      </p>
+      <p>
+        I’m eager to connect with people about new research ideas, or just to chat! Please feel free to
+        reach out at <a href="mailto:ujjaini@utexas.edu">ujjaini@utexas.edu</a>!
+      </p>
+    </section>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Ujjaini Das</span>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
