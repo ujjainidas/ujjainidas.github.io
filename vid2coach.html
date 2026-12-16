@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="wordmark" href="index.html#home" aria-label="Ujjaini Das, home">ujjaini das<span>.</span></a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
@@ -23,13 +24,16 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html#home">Home</a>
         <a class="nav-link" href="index.html#about">About</a>
-        <a class="nav-link" href="dancea11y.pdf">Dance A11y</a>
+        <a class="nav-link" href="index.html#publications">Publications</a>
+        <a class="nav-link" href="dance-a11y.html">Dance A11y</a>
         <a class="nav-link is-current" href="vid2coach.pdf" aria-current="page">Vid2Coach</a>
         <a class="nav-link" href="accessiblerobotoversight.pdf">Accessible HRI</a>
         <a class="nav-link nav-button" href="mailto:ujjaini@utexas.edu">Email me</a>
       </nav>
     </header>
-    <main class="empty-page" aria-label="Vid2Coach page"></main>
+    <main id="main-content" class="empty-page">
+      <h1 class="visually-hidden">Vid2Coach</h1>
+    </main>
     <footer class="site-footer">
       <span>© <span id="year"></span> Ujjaini Das</span>
     </footer>
