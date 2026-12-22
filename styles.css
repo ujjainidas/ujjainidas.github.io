@@ -118,10 +118,30 @@ button { font: inherit; }
   white-space: normal;
   text-wrap: balance;
 }
+.dance-hero-subtitle {
+  margin: -20px 0 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
 .dance-hero .social-link { border-color: rgba(255, 255, 255, 0.82); }
 .dance-hero .social-link img { filter: brightness(0) invert(1); }
 .dance-hero .arxiv-logo { width: 36px; height: auto; }
 .dance-video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; background: var(--ink); }
+.teaching-section, .prototyping-section, .presenting-section { scroll-margin-top: 24px; }
+.teaching-section { padding-top: 0; }
+.teaching-collage { columns: 3; column-gap: 14px; }
+.teaching-collage figure { margin: 0 0 14px; break-inside: avoid; }
+.teaching-collage img { display: block; width: 100%; height: auto; }
+.prototyping-section { padding-top: 0; }
+.prototyping-collage { columns: 3; column-gap: 14px; }
+.prototyping-collage figure { margin: 0 0 14px; break-inside: avoid; }
+.prototyping-collage img { display: block; width: 100%; height: auto; }
+.presenting-section { padding-top: 0; }
+.presenting-collage { columns: 3; column-gap: 14px; }
+.presenting-collage figure { margin: 0 0 14px; break-inside: avoid; }
+.presenting-collage img { display: block; width: 100%; height: auto; }
 .empty-page { min-height: calc(100svh - 139px); }
 .hero-inner {
   width: min(100% - 96px, 960px);
@@ -207,7 +227,12 @@ h1 strong { font-weight: 500; }
   font-size: 36px;
   font-weight: 600;
 }
-.about-section p { margin: 0 0 20px; color: var(--muted); font-size: 16px; line-height: 1.85; }
+.about-section p { 
+  margin: 0 0 20px; 
+  color: var(--muted); 
+  font-size: 19px; 
+  line-height: 1.85; 
+}
 .about-section p:last-child { margin-bottom: 0; }
 .about-section a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--violet); text-underline-offset: 3px; }
 .about-section a:hover { color: var(--violet); }
@@ -232,6 +257,9 @@ h1 strong { font-weight: 500; }
 @media (max-width: 850px) {
   .site-header, .hero-inner, .site-footer { width: min(100% - 48px, 680px); }
   .about-section { width: min(100% - 48px, 680px); }
+  .teaching-collage { columns: 2; }
+  .prototyping-collage { columns: 2; }
+  .presenting-collage { columns: 2; }
   .site-header { height: 74px; }
   .menu-toggle {
     width: 42px;
@@ -280,6 +308,9 @@ h1 strong { font-weight: 500; }
 @media (max-width: 600px) {
   .site-header, .hero-inner, .site-footer { width: calc(100% - 40px); }
   .about-section { width: calc(100% - 40px); padding: 64px 0 76px; }
+  .teaching-collage { column-gap: 10px; }
+  .prototyping-collage { column-gap: 10px; }
+  .presenting-collage { column-gap: 10px; }
   .site-header { height: 68px; }
   .wordmark { font-size: 19px; }
   .empty-page { min-height: calc(100svh - 121px); }
@@ -295,6 +326,7 @@ h1 strong { font-weight: 500; }
   h1 { font-size: clamp(28px, 8.5vw, 42px); }
   .dance-hero-content { width: calc(100% - 40px); gap: 24px; }
   .dance-hero h1 { font-size: 18px; }
+  .dance-hero-subtitle { margin-top: -20px; font-size: 12px; }
   .role { margin-top: 13px; font-size: 18px; }
   .intro-copy { max-width: 440px; font-size: 14px; }
   .text-link { margin-top: 17px; }
