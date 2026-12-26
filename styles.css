@@ -129,7 +129,12 @@ button { font: inherit; }
 .dance-hero .social-link img { filter: brightness(0) invert(1); }
 .dance-hero .arxiv-logo { width: 36px; height: auto; }
 .dance-video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; background: var(--ink); }
-.teaching-section, .prototyping-section, .presenting-section { scroll-margin-top: 24px; }
+section.about-section.teaching-section,
+section.about-section.prototyping-section,
+section.about-section.presenting-section {
+  width: min(100% - 96px, 1120px);
+  scroll-margin-top: 24px;
+}
 .teaching-section { padding-top: 0; }
 .teaching-collage { columns: 3; column-gap: 14px; }
 .teaching-collage figure { margin: 0 0 14px; break-inside: avoid; }
@@ -308,6 +313,9 @@ h1 strong { font-weight: 500; }
 @media (max-width: 600px) {
   .site-header, .hero-inner, .site-footer { width: calc(100% - 40px); }
   .about-section { width: calc(100% - 40px); padding: 64px 0 76px; }
+  section.about-section.teaching-section,
+  section.about-section.prototyping-section,
+  section.about-section.presenting-section { width: calc(100% - 40px); }
   .teaching-collage { column-gap: 10px; }
   .prototyping-collage { column-gap: 10px; }
   .presenting-collage { column-gap: 10px; }
