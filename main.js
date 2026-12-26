@@ -18,4 +18,36 @@ navigation.addEventListener("click", (event) => {
 });
 
 portrait?.addEventListener("error", () => portrait.remove());
+
+const updateHomepageNav = () => {
+  const aboutSection = document.querySelector("#about");
+  const publicationsSection = document.querySelector("#publications");
+  if (!aboutSection || !publicationsSection || !navigation) return;
+
+  const activationLine = 140;
+  const publicationsTop = publicationsSection.getBoundingClientRect().top;
+  const aboutTop = aboutSection.getBoundingClientRect().top;
+
+  let activeHref = "index.html";
+  if (publicationsTop <= activationLine) {
+    activeHref = "#publications";
+  } else if (aboutTop <= activationLine) {
+    activeHref = "#about";
+  }
+
+  navigation.querySelectorAll(".nav-link").forEach((link) => {
+    const isActive = link.getAttribute("href") === activeHref;
+    link.classList.toggle("is-current", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+};
+
+window.addEventListener("scroll", updateHomepageNav, { passive: true });
+window.addEventListener("resize", updateHomepageNav);
+updateHomepageNav();
+
 document.querySelector("#year").textContent = new Date().getFullYear();

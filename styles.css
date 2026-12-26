@@ -14,19 +14,6 @@ html { min-width: 280px; scroll-behavior: smooth; }
 body { margin: 0; min-height: 100vh; overflow-x: hidden; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
-.skip-link {
-  position: absolute;
-  z-index: 10;
-  top: 8px;
-  left: 8px;
-  padding: 10px 14px;
-  transform: translateY(-150%);
-  border-radius: 4px;
-  background: #fff;
-  color: var(--ink);
-  font-weight: 700;
-}
-.skip-link:focus { transform: translateY(0); outline: 2px solid var(--ink); outline-offset: 2px; }
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -38,9 +25,12 @@ button { font: inherit; }
 }
 
 .site-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 5;
-  width: min(100% - 96px, 1240px);
+  background: rgba(248, 251, 250, 0.96);
+  width: 100%;
+  padding: 0 max(48px, calc((100vw - 1240px) / 2));
   height: 82px;
   margin: 0 auto;
   display: flex;
@@ -261,8 +251,16 @@ h1 strong { font-weight: 500; }
   .hero-inner { min-height: 700px; }
 }
 
+@media (min-width: 851px) {
+  main[aria-labelledby="accessible-hri-title"] .dance-hero-content {
+    position: relative;
+    left: -20px;
+  }
+}
+
 @media (max-width: 850px) {
-  .site-header, .hero-inner, .site-footer { width: min(100% - 48px, 680px); }
+  .site-header { width: 100%; padding: 0 24px; }
+  .hero-inner, .site-footer { width: min(100% - 48px, 680px); }
   .about-section { width: min(100% - 48px, 680px); }
   .teaching-collage { columns: 2; }
   .prototyping-collage { columns: 2; }
@@ -313,7 +311,8 @@ h1 strong { font-weight: 500; }
 }
 
 @media (max-width: 600px) {
-  .site-header, .hero-inner, .site-footer { width: calc(100% - 40px); }
+  .site-header { width: 100%; padding: 0 20px; }
+  .hero-inner, .site-footer { width: calc(100% - 40px); }
   .about-section { width: calc(100% - 40px); padding: 64px 0 76px; }
   section.about-section.teaching-section,
   section.about-section.prototyping-section,
@@ -360,6 +359,14 @@ h1 strong { font-weight: 500; }
     font-size: 30px !important;
     white-space: nowrap !important;
   }
+}
+
+header.site-header {
+  position: sticky !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

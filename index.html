@@ -18,9 +18,8 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#home">Skip to main content</a>
-    <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="Ujjaini Das, home">ujjaini das<span>.</span></a>
+    <header class="site-header" style="position: sticky; top: 0; left: 0; right: 0; width: 100%;">
+      <a class="wordmark" href="index.html" aria-label="Ujjaini Das, home">ujjaini das<span>.</span></a>
 
       <button
         class="menu-toggle"
@@ -34,7 +33,7 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a class="nav-link is-current" href="#home" aria-current="page">Home</a>
+        <a class="nav-link is-current" href="index.html" aria-current="page">Home</a>
         <a class="nav-link" href="#about">About</a>
         <a class="nav-link" href="#publications">Publications</a>
         <a class="nav-link" href="dance-a11y.html">Dance A11y</a>
@@ -44,7 +43,7 @@
       </nav>
     </header>
 
-    <main id="home" class="hero">
+    <main class="hero">
       <div class="hero-inner">
         <section class="intro" aria-labelledby="hero-title">
           <h1 id="hero-title">hi! i’m ujjaini</h1>
@@ -157,5 +156,33 @@
     </footer>
 
     <script src="main.js"></script>
+    <script>
+      const homepageNavigation = document.querySelector(".site-nav");
+      const aboutSection = document.querySelector("#about");
+      const publicationsSection = document.querySelector("#publications");
+
+      const updateHomepageNavigation = () => {
+        if (!homepageNavigation || !aboutSection || !publicationsSection) return;
+
+        const activationLine = 140;
+        let activeHref = "index.html";
+        if (publicationsSection.getBoundingClientRect().top <= activationLine) {
+          activeHref = "#publications";
+        } else if (aboutSection.getBoundingClientRect().top <= activationLine) {
+          activeHref = "#about";
+        }
+
+        homepageNavigation.querySelectorAll(".nav-link").forEach((link) => {
+          const isActive = link.getAttribute("href") === activeHref;
+          link.classList.toggle("is-current", isActive);
+          if (isActive) link.setAttribute("aria-current", "page");
+          else link.removeAttribute("aria-current");
+        });
+      };
+
+      window.addEventListener("scroll", updateHomepageNavigation, { passive: true });
+      window.addEventListener("resize", updateHomepageNavigation);
+      updateHomepageNavigation();
+    </script>
   </body>
 </html>
