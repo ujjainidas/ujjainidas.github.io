@@ -12,7 +12,10 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=dance-grid" />
+    <style>
+      main.dance-hero.dance-hero-bright::after { display: none !important; }
+    </style>
   </head>
   <body>
     <header class="site-header" style="position: sticky; top: 0; left: 0; right: 0; width: 100%;">
@@ -31,21 +34,25 @@
         <a class="nav-link nav-button" href="mailto:ujjaini@utexas.edu">Email me</a>
       </nav>
     </header>
-    <main id="main-content" class="dance-hero" aria-labelledby="dance-title">
-      <img class="dance-hero-image" src="dance_a11y/title.JPG" alt="People gathered around a table during accessible dance workshop." />
-      <div class="dance-hero-content">
-        <p class="dance-hero-subtitle">CHI 2026</p>
-        <h1 id="dance-title" style="font-size: 30px; white-space: nowrap;">Co-Designing Multimodal Systems for Accessible Asynchronous Dance Instruction</h1>
-        <div class="dance-paper-links">
-          <!-- <a class="social-link" href="dance_a11y/dancea11y.pdf" aria-label="Open paper PDF" title="Open paper PDF">
-            <img src="cv.png" alt="" aria-hidden="true" />
-          </a> -->
-          <a class="social-link" href="https://arxiv.org/abs/2511.09658" aria-label="Open paper on arXiv" title="Open paper on arXiv">
-            <img class="arxiv-logo" src="arxiv-logo.png" alt="" aria-hidden="true" />
-          </a>
-        </div>
+    <section class="about-section dance-title-section" style="width:100%; max-width:none; margin-left:0; margin-right:0; padding:16px 24px; box-sizing:border-box;" aria-labelledby="dance-title">
+      <div class="dance-title-copy">
+        <p class="dance-hero-subtitle">Published at CHI 2026</p>
+        <h1 id="dance-title"><a href="https://arxiv.org/abs/2511.09658" aria-label="Open paper on arXiv">Co-Designing Multimodal Systems for Accessible Asynchronous Dance Instruction</a></h1>
       </div>
+    </section>
+    <main id="main-content" class="dance-hero dance-hero-bright" aria-label="Dance A11y workshop" style="--hero-overlay: transparent;">
+      <img class="dance-hero-image" src="dance_a11y/title.JPG" alt="People gathered around a table during accessible dance workshop." />
     </main>
+    <section class="about-section paper-link-section" aria-labelledby="paper-link-title">
+      <div class="paper-link-buttons">
+        <a class="social-link" href="dance_a11y/dancea11y.pdf" aria-label="Open paper PDF" title="Open paper PDF">
+          <img src="cv.png" alt="" aria-hidden="true" />
+        </a>
+        <a class="social-link" href="https://arxiv.org/abs/2511.09658" aria-label="Open paper on arXiv" title="Open paper on arXiv">
+          <img class="arxiv-logo" src="arxiv-logo.png" alt="" aria-hidden="true" />
+        </a>
+      </div>
+    </section>
     <section class="about-section project-overview" aria-label="Project overview">
       <h2 id="teaching-title">overview</h2>
       <p>Asynchronous dance learning, such as through videos, has grown in popularity alongside social media and video platforms, presenting a convenient way to learn and practice dance movements. However, such videos are overly reliant on visual demonstrations and are inaccessible for blind and low-vision (BLV) audiences. My project explored how multimodal dance instruction techniques can be translated into systems that help BLV individuals learn dance asynchronously.</p>
