@@ -137,7 +137,8 @@ section.about-section.paper-link-section,
 section.about-section.project-overview,
 section.about-section.teaching-section,
 section.about-section.prototyping-section,
-section.about-section.presenting-section {
+section.about-section.presenting-section,
+section.about-section.codesign-session-section {
   width: min(100% - 96px, 1120px);
   scroll-margin-top: 24px;
 }
@@ -153,6 +154,10 @@ section.about-section.presenting-section {
 .presenting-collage { columns: 4; column-gap: 14px; }
 .presenting-collage figure { margin: 0 0 14px; break-inside: avoid; }
 .presenting-collage img { display: block; width: 100%; height: auto; }
+.codesign-session-section { padding-top: 0; }
+.codesign-session-collage { columns: 4; column-gap: 14px; }
+.codesign-session-collage figure { margin: 0 0 14px; break-inside: avoid; }
+.codesign-session-collage img { display: block; width: 100%; height: auto; }
 .empty-page { min-height: calc(100svh - 139px); }
 .hero-inner {
   width: min(100% - 96px, 960px);
@@ -291,6 +296,7 @@ section.dance-title-section.about-section {
   .teaching-collage { columns: 2; }
   .prototyping-collage { columns: 2; }
   .presenting-collage { columns: 2; }
+  .codesign-session-collage { columns: 2; }
   .site-header { height: 74px; }
   .menu-toggle {
     width: 42px;
@@ -344,10 +350,12 @@ section.dance-title-section.about-section {
   section.about-section.project-overview,
   section.about-section.teaching-section,
   section.about-section.prototyping-section,
-  section.about-section.presenting-section { width: calc(100% - 40px); }
+  section.about-section.presenting-section,
+  section.about-section.codesign-session-section { width: calc(100% - 40px); }
   .teaching-collage { column-gap: 10px; }
   .prototyping-collage { column-gap: 10px; }
   .presenting-collage { column-gap: 10px; }
+  .codesign-session-collage { column-gap: 10px; }
   .site-header { height: 68px; }
   .wordmark { font-size: 19px; }
   .empty-page { min-height: calc(100svh - 121px); }
