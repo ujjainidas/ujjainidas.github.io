@@ -33,8 +33,9 @@
     </header>
     <section class="about-section dance-title-section" style="width:100%; max-width:none; margin-left:0; margin-right:0; padding:16px 24px; box-sizing:border-box;" aria-labelledby="vid2coach-title">
       <div class="dance-title-copy">
-        <p class="dance-hero-subtitle">Published at UIST 2025</p>
+        <p class="dance-hero-subtitle">UIST 2025, CVPR EgoVis/VAR Workshops</p>
         <h1 id="vid2coach-title"><a href="https://arxiv.org/abs/2506.00717" aria-label="Open Vid2Coach paper on arXiv">Vid2Coach: Transforming How-To Videos into Task Assistants</a></h1>
+        <p class="dance-hero-subtitle author-list"><a href="https://minahuh.com">Mina Huh</a>, <a href="https://zihuixue.github.io/">Zihui Xue</a>, Ujjaini Das, <a href="https://ashutoshkr.me/">Kumar Ashutosh</a>, <a href="https://www.cs.utexas.edu/~grauman/">Kristen Grauman</a>, <a href="https://amypavel.com">Amy Pavel</a></p>
       </div>
     </section>
     <main id="main-content" class="dance-hero vid2coach-hero" aria-label="Vid2Coach workshop">
@@ -42,8 +43,8 @@
     </main>
     <section class="about-section paper-link-section" aria-label="Link to Vid2Coach paper">
       <div class="paper-link-buttons">
-        <a class="social-link" style="width:72px" href="vid2coach/vid2coach.pdf" aria-label="Open paper PDF" title="Open paper PDF">
-          <img src="cv.png" alt="" aria-hidden="true" />
+        <a class="social-link" style="width:72px" href="https://youtu.be/M0j2TmezItI" aria-label="Open Vid2Coach demo video" title="Open demo video">
+          <img src="video.png" alt="" aria-hidden="true" />
         </a>
         <a class="social-link" style="width:72px" href="https://arxiv.org/abs/2506.00717" aria-label="Open Vid2Coach paper on arXiv" title="Open paper on arXiv">
           <img class="arxiv-logo" src="arxiv-logo.png" alt="" aria-hidden="true" />
@@ -55,6 +56,30 @@
       <p>People use how-to videos to learn a range of skills. However, these videos often rely on visual demonstrations that are inaccessible to blind and low-vision (BLV) audiences. We created Vid2Coach, a wearable task assistant that guides users through tasks from how-to videos non-visually. The system converts visual and spoken instructions into a series of task steps that are navigable with user voice commands. Using the camera stream from smart glasses, the system monitors user progress and provides both proactive and reactive (live visual Q/A) feedback.</p>
       <p>Video often use visual descriptors for progress checks (for example, “Cook until the edges appear brown” or “Mix until the dough is smooth”) that are difficult for BLV audiences to follow. To address this, I compiled databases of 100+ existing resources containing BLV-specific techniques and workarounds for cooking and crafting-related tasks (for example, “Cook until the sizzling sound decreases” or “Use a finger to feel that the dough is pliable”). I incorporated text chunks from these databases into system responses using retrieval-augmented-generation.</p>
       <p>I led user studies of Vid2Coach with 8 BLV participants completing cooking recipes, comparing their performance using Vid2Coach against existing videos, transcripts, and available resources. Participants completed cooking tasks with 58.5% fewer errors using Vid2Coach than with their existing methods.</p>
+    </section>
+    <section class="about-section system-section" aria-labelledby="system-title">
+      <h2 id="system-title">system</h2>
+      <img class="system-image" src="vid2coach/system.jpg" alt="Vid2Coach system workflow and interface." loading="lazy" decoding="async" />
+      <p>Vid2Coach creates step-by-step instructions by analyzing the narration and visual demonstrations in a how-to video (A). It draws on my databases of existing accessible resources to incorporate non-visual strategies and workarounds into system responses with RAG (B).</p>
+    </section>
+    <section class="about-section evaluation-section" aria-labelledby="evaluation-title">
+      <h2 id="evaluation-title">evaluation</h2>
+      <img class="evaluation-image" src="vid2coach/eval_setup.jpg" alt="Vid2Coach evaluation setup comparing baseline and wearable system conditions." loading="lazy" decoding="async" />
+      <p>In the baseline condition, participants used their phones to listen to the video instructions (A) or call visual interpreters (e.g., BeMyEyes) for assistance (B). In the Vid2Coach condition, participants interacted with the system hands-free via Meta glasses and free-form speech (C).</p>
+      <img class="evaluation-image" src="vid2coach/eval_setup2.jpg" alt="Participants receiving real-time feedback and asking free-form questions with Vid2Coach." loading="lazy" decoding="async" />
+      <p>Participants used Vid2Coach to receive real-time feedback and ask free-form questions during cooking.</p>
+    </section>
+    <section class="about-section demo-section" aria-labelledby="demo-title">
+      <h2 id="demo-title">demo</h2>
+      <iframe
+        class="dance-video"
+        src="https://www.youtube-nocookie.com/embed/M0j2TmezItI"
+        title="Vid2Coach demo"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
     </section>
     <footer class="site-footer">
       <span>© <span id="year"></span> Ujjaini Das</span>
