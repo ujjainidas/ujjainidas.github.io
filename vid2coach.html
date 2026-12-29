@@ -53,16 +53,16 @@
     </section>
     <section class="about-section project-overview" aria-label="Project overview">
       <h2>overview</h2>
-      <p>People use how-to videos to learn a range of skills. However, these videos often rely on visual demonstrations that are inaccessible to blind and low-vision (BLV) audiences. We created Vid2Coach, a wearable task assistant that guides users through tasks from how-to videos non-visually. The system converts visual and spoken instructions into a series of task steps that are navigable with user voice commands. Using the camera stream from smart glasses, the system monitors user progress and provides both proactive and reactive (live visual Q/A) feedback.</p>
+      <p>People use how-to videos to learn a range of skills. However, these videos often rely on visual demonstrations that are inaccessible to blind and low-vision (BLV) audiences. We created <a href="#system">Vid2Coach</a>, a wearable task assistant that guides users through tasks from how-to videos non-visually. The system converts visual and spoken instructions into a series of task steps that are navigable with user voice commands. Using the camera stream from smart glasses, the system monitors user progress and provides both proactive and reactive (live visual Q/A) feedback.</p>
       <p>Video often use visual descriptors for progress checks (for example, “Cook until the edges appear brown” or “Mix until the dough is smooth”) that are difficult for BLV audiences to follow. To address this, I compiled databases of 100+ existing resources containing BLV-specific techniques and workarounds for cooking and crafting-related tasks (for example, “Cook until the sizzling sound decreases” or “Use a finger to feel that the dough is pliable”). I incorporated text chunks from these databases into system responses using retrieval-augmented-generation.</p>
-      <p>I led user studies of Vid2Coach with 8 BLV participants completing cooking recipes, comparing their performance using Vid2Coach against existing videos, transcripts, and available resources. Participants completed cooking tasks with 58.5% fewer errors using Vid2Coach than with their existing methods.</p>
+      <p>I led <a href="#evaluation">user studies</a> of Vid2Coach with 8 BLV participants completing cooking recipes, comparing their performance using Vid2Coach against existing videos, transcripts, and available resources. Participants completed cooking tasks with 58.5% fewer errors using Vid2Coach than with their existing methods.</p>
     </section>
-    <section class="about-section system-section" aria-labelledby="system-title">
+    <section id="system" class="about-section system-section" aria-labelledby="system-title">
       <h2 id="system-title">system</h2>
       <img class="system-image" src="vid2coach/system.jpg" alt="Vid2Coach system workflow and interface." loading="lazy" decoding="async" />
       <p>Vid2Coach creates step-by-step instructions by analyzing the narration and visual demonstrations in a how-to video (A). It draws on my databases of existing accessible resources to incorporate non-visual strategies and workarounds into system responses with RAG (B).</p>
     </section>
-    <section class="about-section evaluation-section" aria-labelledby="evaluation-title">
+    <section id="evaluation" class="about-section evaluation-section" aria-labelledby="evaluation-title">
       <h2 id="evaluation-title">evaluation</h2>
       <img class="evaluation-image" src="vid2coach/eval_setup.jpg" alt="Vid2Coach evaluation setup comparing baseline and wearable system conditions." loading="lazy" decoding="async" />
       <p>In the baseline condition, participants used their phones to listen to the video instructions (A) or call visual interpreters (e.g., BeMyEyes) for assistance (B). In the Vid2Coach condition, participants interacted with the system hands-free via Meta glasses and free-form speech (C).</p>
