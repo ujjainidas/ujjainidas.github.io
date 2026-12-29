@@ -164,6 +164,7 @@ section.about-section.evaluation-section,
 section.about-section.demo-section,
 section.about-section.teaching-section,
 section.about-section.prototyping-section,
+section.about-section.system-designs-section,
 section.about-section.presenting-section,
 section.about-section.codesign-session-section,
 section.about-section.system-patterns-section {
@@ -178,6 +179,10 @@ section.about-section.system-patterns-section {
 .prototyping-collage { columns: 4; column-gap: 14px; }
 .prototyping-collage figure { margin: 0 0 14px; break-inside: avoid; }
 .prototyping-collage img { display: block; width: 100%; height: auto; }
+.system-designs-section { padding-top: 0; }
+.system-designs-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.system-designs-gallery img { display: block; width: 100%; height: auto; }
+section.about-section.system-designs-section p { text-align: center; }
 .presenting-section { padding-top: 0; }
 .presenting-collage { columns: 4; column-gap: 14px; }
 .presenting-collage figure { margin: 0 0 14px; break-inside: avoid; }
@@ -382,11 +387,13 @@ section.dance-title-section.about-section {
   section.about-section.demo-section,
   section.about-section.teaching-section,
   section.about-section.prototyping-section,
+  section.about-section.system-designs-section,
   section.about-section.presenting-section,
   section.about-section.codesign-session-section,
   section.about-section.system-patterns-section { width: calc(100% - 40px); }
   .teaching-collage { column-gap: 10px; }
   .prototyping-collage { column-gap: 10px; }
+  .system-designs-gallery { gap: 10px; }
   .presenting-collage { column-gap: 10px; }
   .codesign-session-collage { column-gap: 10px; }
   .site-header { height: 68px; }
