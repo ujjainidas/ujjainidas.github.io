@@ -149,6 +149,8 @@ main.dance-heromain.dance-hero.dance-hero-bright::after { display: none !importa
 .system-section { padding-top: 0; }
 .system-image,
 .evaluation-image { display: block; width: 75%; height: auto; margin: 0 auto; }
+.system-patterns-image { display: block; width: 75%; height: auto; margin: 0 auto; }
+section.about-section.system-patterns-section p { text-align: center; }
 section.about-section.system-section p,
 section.about-section.evaluation-section p,
 section.about-section.demo-section p {
@@ -163,7 +165,8 @@ section.about-section.demo-section,
 section.about-section.teaching-section,
 section.about-section.prototyping-section,
 section.about-section.presenting-section,
-section.about-section.codesign-session-section {
+section.about-section.codesign-session-section,
+section.about-section.system-patterns-section {
   width: min(100% - 96px, 1120px);
   scroll-margin-top: 24px;
 }
@@ -180,6 +183,7 @@ section.about-section.codesign-session-section {
 .presenting-collage figure { margin: 0 0 14px; break-inside: avoid; }
 .presenting-collage img { display: block; width: 100%; height: auto; }
 .codesign-session-section { padding-top: 0; }
+.system-patterns-section { padding-top: 0; }
 .codesign-session-collage { columns: 4; column-gap: 14px; }
 .codesign-session-collage figure { margin: 0 0 14px; break-inside: avoid; }
 .codesign-session-collage img { display: block; width: 100%; height: auto; }
@@ -379,7 +383,8 @@ section.dance-title-section.about-section {
   section.about-section.teaching-section,
   section.about-section.prototyping-section,
   section.about-section.presenting-section,
-  section.about-section.codesign-session-section { width: calc(100% - 40px); }
+  section.about-section.codesign-session-section,
+  section.about-section.system-patterns-section { width: calc(100% - 40px); }
   .teaching-collage { column-gap: 10px; }
   .prototyping-collage { column-gap: 10px; }
   .presenting-collage { column-gap: 10px; }
