@@ -183,6 +183,7 @@ section.about-section.system-patterns-section {
 .system-designs-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
 .system-designs-gallery img { display: block; width: 100%; height: auto; }
 section.about-section.system-designs-section p { text-align: center; }
+.affinity-diagrams-gallery img { display: block; width: 75%; height: auto; margin: 0 auto; }
 .presenting-section { padding-top: 0; }
 .presenting-collage { columns: 4; column-gap: 14px; }
 .presenting-collage figure { margin: 0 0 14px; break-inside: avoid; }
